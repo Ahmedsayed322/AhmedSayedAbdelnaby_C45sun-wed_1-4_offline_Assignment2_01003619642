@@ -11,4 +11,4 @@ var findKthPositive = function (arr, k) {
   }
   return missingValue;
 };
-console.log(findKthPositive([1, 2], 1));
+
